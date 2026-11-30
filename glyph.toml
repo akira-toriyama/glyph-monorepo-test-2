@@ -25,13 +25,13 @@ exclude_authors = ['dependabot[bot]', 'renovate[bot]']
 # name = "core"           # other package claims; a scope calls it (core)
 
 [[packages]]
-path = "camp"           # tags camp/vX.Y.Z; a scope calls it (camp)
+path = "camp" # tags camp/vX.Y.Z; a scope calls it (camp)
 
 [[packages]]
-path = "travel"         # tags travel/vX.Y.Z; a scope calls it (travel)
+path = "travel" # tags travel/vX.Y.Z; a scope calls it (travel)
 
 [[packages]]
-path = "travel/onsen"   # tags travel/onsen/vX.Y.Z; a scope calls it (onsen)
+path = "travel/onsen" # tags travel/onsen/vX.Y.Z; a scope calls it (onsen)
 
 [commit]
 
